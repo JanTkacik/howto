@@ -1,6 +1,6 @@
 # Personal gitignore
 
-See https://medium.com/@peter_graham/how-to-create-a-local-gitignore-1b19f083492b
+See [Idea article](https://medium.com/@peter_graham/how-to-create-a-local-gitignore-1b19f083492b)
 
 ## How to
 
